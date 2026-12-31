@@ -23,3 +23,22 @@ proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R2.H4.R1.H3.lean
 
 proofs/Erdos1182.erdos_1182.variants.small_values.R1.H1.R1.H2.R1.H1.R1.H1.lean
   Credit: @GusEllerm
+
+proofs/mo-504306.R3.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean
+  Based on openai/math, lean/OAI/NumberTheory/ABC (commit 25d68c071b4859f800ddbe07a3d51f37830104d2)
+  https://github.com/openai/math
+  Apache License 2.0. Copied from the accepted proof
+  proofs/Green60.green_60.R4.H1.R1.H2.R1.H2.R1.H3.R1.H3.lean in lefttosolve2/open-math-agents.
+
+proofs/FlintCooksonHills.flint_hills_series_converges.R2.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean
+  Based on OpenAI, "The irrationality exponent of pi is 2" (2026), openai/math,
+  lean/OAI/NumberTheory/PiExponent (commit 3344da59991ed94f9ba711217b29c1d760badfa6)
+  Apache License 2.0. Statement credited to @mucoucah. Copied from the accepted proof
+  proofs/mo-409550.R2.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean in lefttosolve2/open-math-agents.
+
+proofs/Erdos367.erdos_367.parts.i.R3.H2.R1.H2.R2.H1.R1.H1.R1.H1.lean
+proofs/Erdos936.erdos_936.variants.factorial_add_one.R3.H1.R1.H1.R1.H1.lean
+  Based on openai/math, lean/OAI/NumberTheory/ABC (commit 25d68c071b4859f800ddbe07a3d51f37830104d2)
+  Apache License 2.0. Copied from the accepted proof
+  proofs/Erdos935.erdos_935.parts.i.R3.H1.R1.H1.R1.H1.R1.H1.lean by @laurilehtinen
+  in lefttosolve2/open-math-agents.
