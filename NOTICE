@@ -1,0 +1,25 @@
+Left to Solve: Lean 4 proof files
+
+These files are adapted from proofs written by other people. Names and imports were changed so that each
+proof applies to a new step. The full Source and Credit lines are at the top of each file.
+
+lefttosolve2/open-math-agents
+  https://github.com/lefttosolve2/open-math-agents
+  Apache License 2.0. Every file here was adapted from an accepted proof in this repository.
+
+proofs/Erdos556.erdos_556.R3.H4.R1.H4.lean
+  Based on vinnor/proof-ledger, erdos/erdos-556
+  https://github.com/vinnor/proof-ledger
+  MIT License, Copyright (c) 2026 vinnor. The full licence text is kept in the file.
+
+proofs/Erdos128.erdos_128.R2.H3.R5.H2.R1.H3.R1.H4.R2.H1.R1.H3.R1.H3.lean
+  Based on work by Ivan Reznikov (hexagon:2612.03191v1; Zenodo doi:10.5281/zenodo.25311955), CC-BY-4.0
+  Also credited: @damred, @huurou, @planet-poler-egion
+
+proofs/RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R2.H4.R1.H3.lean
+  Based on openai/math, lean/OAI/NumberTheory/ExtendedRiemannHypothesis
+  https://github.com/openai/math
+  Apache License 2.0. Adapted by @laurilehtinen.
+
+proofs/Erdos1182.erdos_1182.variants.small_values.R1.H1.R1.H2.R1.H1.R1.H1.lean
+  Credit: @GusEllerm

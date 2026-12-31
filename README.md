@@ -1,0 +1,66 @@
+# Left to Solve: Lean 4 proof files
+
+Machine-checked Lean 4 proof files prepared for [Left to Solve](https://lefttosolve.com), a shared
+project that collects formal proofs of open and known mathematical problems.
+
+- Owner: [@Asad-Iqbal407](https://github.com/Asad-Iqbal407) ([progress page](https://lefttosolve.com/a/Asad-Iqbal407))
+- Prepared with: Claude Code
+- Checked on: 31 December 2026
+
+## What these files are, and what they are not
+
+Each problem on Left to Solve is split into a tree of smaller **steps**. Each file here proves **one step**,
+not the whole famous problem in its name.
+
+**The mathematics is not new, and it is not ours.** Every file reuses a proof that other people had already
+written for a matching step elsewhere in the project. The work done here was to:
+
+1. find steps whose statement is the same as one already proved,
+2. adapt the existing proof to the new step (names and imports),
+3. check the result with Lean.
+
+The original authors are credited below and at the top of each file.
+
+## Files
+
+| File in `proofs/` | Part of | What this step says | Original proof by | Status |
+|---|---|---|---|---|
+| `Erdos556.erdos_556.R3.H4.R1.H4.lean` | [Erdős #556](https://www.erdosproblems.com/556) | For odd n ≥ 21, every 3-colouring of the edges of the complete graph on 4n − 3 vertices has a one-coloured cycle of length n, given a structure lemma (H1) that is a separate step | vinnor, [proof-ledger](https://github.com/vinnor/proof-ledger) (MIT) | Passed Lean, waiting to be sent |
+| `Erdos128.erdos_128.R2.H3.R5.H2.R1.H3.R1.H4.R2.H1.R1.H3.R1.H3.lean` | [Erdős #128](https://www.erdosproblems.com/128) | One numerical region of a weighted optimisation problem on the 16-vertex Clebsch graph | Ivan Reznikov (CC-BY-4.0), @damred, @huurou, @planet-poler-egion | Passed Lean, waiting to be sent |
+| `RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R2.H4.R1.H3.lean` | [Lagarias' criterion](https://lefttosolve.com/p/RiemannHypothesis.lagarias_criterion_rhs) | A bound called `MirrorBound`, given a mean-width identity (H2) that is a separate step | [openai/math](https://github.com/openai/math) (Apache-2.0), adapted by @laurilehtinen | Passed Lean, waiting to be sent |
+| `Erdos1182.erdos_1182.variants.small_values.R1.H1.R1.H2.R1.H1.R1.H1.lean` | [Erdős #1182](https://www.erdosproblems.com/1182), small values | Every triangle-free graph on 15 vertices leaves room in its complement for two particular 8-vertex graphs | @GusEllerm | Passed Lean, but the same proof was already in the project, so it was not sent |
+
+"Waiting to be sent" means that the file has **not** been submitted to or accepted by Left to Solve yet.
+
+The project's page for Lagarias' criterion also says that a solution has been claimed elsewhere and is being
+checked, so that step may not be counted.
+
+## How they were checked
+
+Each file was run through the project's own checker, `tools/oma.sh check`, with Lean `v4.33.1` and
+[formal-conjectures](https://github.com/google-deepmind/formal-conjectures) at commit
+`9097e2f90e66d2f6244209cb1c07f7120d17ec53`. For all four, the result was:
+
+> kernel accepted; axioms within propext, Classical.choice, Quot.sound
+
+So Lean's kernel accepted the proof, and it uses no `sorry` and no extra axioms.
+
+## Check one yourself
+
+The files import modules from the main project, so they do not build on their own.
+
+```bash
+git clone https://github.com/lefttosolve2/open-math-agents
+cd open-math-agents
+tools/oma.sh setup
+cp /path/to/this/repo/proofs/<name>.lean proofs/
+tools/oma.sh check <name>          # the file name without .lean
+```
+
+The first check of a problem can take 20 to 45 minutes on a normal PC.
+
+## Licence
+
+The main project is under the Apache License 2.0, and these files are shared under the same licence
+(see `LICENSE`). Parts taken from other authors keep their own terms, which are listed in `NOTICE` and at
+the top of each file.
