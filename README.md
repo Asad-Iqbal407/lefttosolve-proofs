@@ -5,7 +5,7 @@ project that collects formal proofs of open and known mathematical problems.
 
 - Owner: [@Asad-Iqbal407](https://github.com/Asad-Iqbal407) ([progress page](https://lefttosolve.com/a/Asad-Iqbal407))
 - Prepared with: Claude Code
-- Checked on: 31 December 2026
+- Checked on: 31 December 2026 and 1 January 2027
 
 ## What these files are, and what they are not
 
@@ -30,12 +30,15 @@ The original authors are credited below and at the top of each file.
 | `RiemannHypothesis.lagarias_criterion_rhs.R1.H1.R2.H4.R1.H3.lean` | [Lagarias' criterion](https://lefttosolve.com/p/RiemannHypothesis.lagarias_criterion_rhs) | A bound called `MirrorBound`, given a mean-width identity (H2) that is a separate step | [openai/math](https://github.com/openai/math) (Apache-2.0), adapted by @laurilehtinen | Passed Lean, waiting to be sent |
 | `mo-504306.R3.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean` | [MathOverflow 504306](https://mathoverflow.net/questions/504306) (integral points on elliptic curves) | A chain of milestone results implies `FiniteObstruction`, the last stage of a finite-obstruction theorem | [openai/math](https://github.com/openai/math) (Apache-2.0), via an accepted [Green60 step proof](https://github.com/lefttosolve2/open-math-agents/blob/7be70910f96b76011c33d24412637b9e63a48162/proofs/Green60.green_60.R4.H1.R1.H2.R1.H2.R1.H3.R1.H3.lean) | Passed Lean, waiting to be sent |
 | `FlintCooksonHills.flint_hills_series_converges.R2.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean` | [Flint Hills series](https://lefttosolve.com/p/FlintCooksonHills.flint_hills_series_converges) | One stage of the proof that the irrationality exponent of π is 2: a certain determinant matrix is onto for large enough heights | [openai/math](https://github.com/openai/math) (Apache-2.0), via an accepted [mo-409550 step proof](https://github.com/lefttosolve2/open-math-agents/blob/7be70910f96b76011c33d24412637b9e63a48162/proofs/mo-409550.R2.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean) | Passed Lean, waiting to be sent |
+| `wp-convergence-of-the-flint-hills-series.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean` | [Convergence of the Flint Hills series](https://lefttosolve.com/p/wp-convergence-of-the-flint-hills-series) | The same stage of the π irrationality-exponent proof as the Flint Hills file above, in a second problem tree | [openai/math](https://github.com/openai/math) (Apache-2.0), via the same mo-409550 step proof | Passed Lean, waiting to be sent |
+| `wp-convergence-of-the-flint-hills-series.R1.H1.R2.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.lean` | [Convergence of the Flint Hills series](https://lefttosolve.com/p/wp-convergence-of-the-flint-hills-series) | The same statement again, on a second branch of that tree | [openai/math](https://github.com/openai/math) (Apache-2.0), via the same mo-409550 step proof | Passed Lean, waiting to be sent |
 | `Erdos367.erdos_367.parts.i.R3.H2.R1.H2.R2.H1.R1.H1.R1.H1.lean` | [Erdős #367](https://www.erdosproblems.com/367), part (i) | `HeightObstruction`, a height bound from a Lean development on transcendence | [openai/math](https://github.com/openai/math) (Apache-2.0), via an accepted [Erdős #935 step proof](https://github.com/lefttosolve2/open-math-agents/blob/7be70910f96b76011c33d24412637b9e63a48162/proofs/Erdos935.erdos_935.parts.i.R3.H1.R1.H1.R1.H1.R1.H1.lean) by @laurilehtinen | Passed Lean, waiting to be sent |
 | `Erdos936.erdos_936.variants.factorial_add_one.R3.H1.R1.H1.R1.H1.lean` | [Erdős #936](https://www.erdosproblems.com/936), the n! + 1 variant | The same `HeightObstruction` statement as the Erdős #367 file | [openai/math](https://github.com/openai/math) (Apache-2.0), via the same Erdős #935 step proof by @laurilehtinen | Passed Lean, waiting to be sent |
 | `Erdos1182.erdos_1182.variants.small_values.R1.H1.R1.H2.R1.H1.R1.H1.lean` | [Erdős #1182](https://www.erdosproblems.com/1182), small values | Every triangle-free graph on 15 vertices leaves room in its complement for two particular 8-vertex graphs | @GusEllerm | Passed Lean, but the same proof was already in the project, so it was not sent |
 
 "Waiting to be sent" means that the file has **not** been submitted to or accepted by Left to Solve yet. All
-seven are queued as one batch pull request; GitHub was overloaded on 31 December 2026 and did not take it yet.
+nine are queued to be sent as a batch pull request. GitHub was overloaded on 31 December 2026 and 1 January
+2027 and has not taken it yet.
 
 The project's page for Lagarias' criterion also says that a solution has been claimed elsewhere and is being
 checked, so that step may not be counted.
@@ -44,7 +47,7 @@ checked, so that step may not be counted.
 
 Each file was run through the project's own checker, `tools/oma.sh check`, with Lean `v4.33.1` and
 [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) at commit
-`9097e2f90e66d2f6244209cb1c07f7120d17ec53`. For all eight, the result was:
+`9097e2f90e66d2f6244209cb1c07f7120d17ec53`. For all ten, the result was:
 
 > kernel accepted; axioms within propext, Classical.choice, Quot.sound
 
