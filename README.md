@@ -42,11 +42,16 @@ and which published argument it follows.
 | `Erdos1034.erdos_1034.variants.k4_free.lean` | A conjecture of Erdős and Faudree fails even for graphs without a K₄ (construction by Jie Ma and Quanyu Tang) | 3,649 (was 8,756) | @Genbox | Sent, waiting ([receipt 216173](https://lefttosolve.com/r/216173)) |
 | `Borsuk.borsuk_conjecture.four.nine_parts.lean` | Every bounded set in four dimensions splits into nine parts of smaller diameter | 4,024 (was 9,042) | @Genbox | Sent, waiting ([receipt 216264](https://lefttosolve.com/r/216264)) |
 | `Erdos1182.erdos_1182.parts.ii.lean` | The function F(n) of Erdős problem 1182 grows linearly | 2,503 (was 14,007) | @Genbox | Sent, waiting ([receipt 216652](https://lefttosolve.com/r/216652)) |
-| `Erdos503.erdos_503.variants.lower_bound.lean` | In n dimensions there are n(n + 1)/2 points such that every three of them form an isosceles triangle | 1,656 (was 4,391) | @luciusacarr | Sent, waiting ([receipt 216870](https://lefttosolve.com/r/216870)) |
+| `Erdos503.erdos_503.variants.lower_bound.lean` | In n dimensions there are n(n + 1)/2 points such that every three of them form an isosceles triangle | 1,666 (was 4,391) | @luciusacarr | First copy sent with the mistake described below ([receipt 216870](https://lefttosolve.com/r/216870)); corrected copy being checked |
 | `Erdos902.erdos_902.variants.erdos_lower.lean` | A tournament in which every n players are all beaten by some other player needs at least 2^(n + 1) − 1 players | 1,761 (was 4,329) | @Deldor14 | Sent, waiting ([receipt 217201](https://lefttosolve.com/r/217201)) |
+| `Erdos762.erdos_762.variants.bounded_clique_number.lean` | For every n there is a constant f so that a graph without a clique of n vertices has chromatic number at most its cochromatic number plus f | 2,152 (was 5,308) | @Genbox | First copy sent with the mistake described below ([receipt 217521](https://lefttosolve.com/r/217521)); corrected copy being checked |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All eight files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. Seven of the nine files passed `tools/check.sh` on our own computer.
+
+The other two, Erdős 503 and Erdős 762, were sent by mistake although `tools/check.sh` had refused them: a line `open Classical`
+makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. The copies in this folder have that
+line corrected (`open scoped Classical`), are being checked again, and will be sent again if they pass.
 
 ## Step proofs
 

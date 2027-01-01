@@ -11,7 +11,8 @@ are the vectors `e i + e j` of `ℝ ^ (n + 1)`, moved into the hyperplane of vec
 identifies with `ℝ ^ n`. The squared distance of two points is the size of the symmetric difference of their pairs.
 -/
 
-open Finset Classical
+open Finset
+open scoped Classical
 
 theorem OMA.solution : type_of% @Erdos503.erdos_503.variants.lower_bound := by
   rintro (_ | n)
