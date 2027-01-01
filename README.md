@@ -45,9 +45,10 @@ and which published argument it follows.
 | `Erdos503.erdos_503.variants.lower_bound.lean` | In n dimensions there are n(n + 1)/2 points such that every three of them form an isosceles triangle | 1,666 (was 4,391) | @luciusacarr | First copy sent with the mistake described below ([receipt 216870](https://lefttosolve.com/r/216870)); corrected copy being checked |
 | `Erdos902.erdos_902.variants.erdos_lower.lean` | A tournament in which every n players are all beaten by some other player needs at least 2^(n + 1) − 1 players | 1,761 (was 4,329) | @Deldor14 | Sent, waiting ([receipt 217201](https://lefttosolve.com/r/217201)) |
 | `Erdos762.erdos_762.variants.bounded_clique_number.lean` | For every n there is a constant f so that a graph without a clique of n vertices has chromatic number at most its cochromatic number plus f | 2,152 (was 5,308) | @Genbox | First copy sent with the mistake described below ([receipt 217521](https://lefttosolve.com/r/217521)); corrected copy being checked |
+| `Erdos1182.erdos_1182.variants.nikiforov_rousseau.lean` | The function F(n) of Erdős problem 1182 is smaller than 50n for large n | 2,248 (was 6,847) | @steveDOTdigital | Sent, waiting ([receipt 217595](https://lefttosolve.com/r/217595)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. Seven of the nine files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. Eight of the ten files passed `tools/check.sh` on our own computer.
 
 The other two, Erdős 503 and Erdős 762, were sent by mistake although `tools/check.sh` had refused them: a line `open Classical`
 makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. The copies in this folder have that
