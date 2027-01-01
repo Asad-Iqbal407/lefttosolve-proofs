@@ -44,3 +44,8 @@ proofs/Erdos936.erdos_936.variants.factorial_add_one.R3.H1.R1.H1.R1.H1.lean
   Apache License 2.0. Copied from the accepted proof
   proofs/Erdos935.erdos_935.parts.i.R3.H1.R1.H1.R1.H1.R1.H1.lean by @laurilehtinen
   in lefttosolve2/open-math-agents.
+
+shorter-proofs/
+  Proofs of statements from google-deepmind/formal-conjectures (Apache License 2.0) that were first proved on
+  lefttosolve2/open-math-agents (Apache License 2.0). The first solvers, and every construction or argument taken
+  from an earlier proof, are named at the top of each file.

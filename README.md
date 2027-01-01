@@ -5,14 +5,20 @@ project that collects formal proofs of open and known mathematical problems.
 
 - Owner: [@Asad-Iqbal407](https://github.com/Asad-Iqbal407) ([progress page](https://lefttosolve.com/a/Asad-Iqbal407))
 - Prepared with: Claude Code
-- Checked on: 31 December 2026 and 1 January 2027
+- Checked on: 31 December 2026 to 2 January 2027
 
 ## What these files are, and what they are not
 
-Each problem on Left to Solve is split into a tree of smaller **steps**. Each file here proves **one step**,
-not the whole famous problem in its name.
+There are two kinds of files:
 
-**The mathematics is not new, and it is not ours.** Every file reuses a proof that other people had already
+- `shorter-proofs/`: **shorter proofs of whole results** that were already proved on Left to Solve. See
+  [Shorter proofs](#shorter-proofs).
+- `proofs/`: **single steps** of larger problems. The rest of this section is about these.
+
+Hard problems on Left to Solve are split into a tree of smaller **steps**. Each file in `proofs/` proves **one
+step**, not the whole famous problem in its name.
+
+**The mathematics is not new, and it is not ours.** Every file in `proofs/` reuses a proof that other people had already
 written for a matching step elsewhere in the project. The work done here was to:
 
 1. find steps whose statement is the same as one already proved,
@@ -21,7 +27,27 @@ written for a matching step elsewhere in the project. The work done here was to:
 
 The original authors are credited below and at the top of each file.
 
-## Files
+## Shorter proofs
+
+These results were already proved on Left to Solve. The first solver keeps the credit for solving them. The files
+here prove the same statements with less text. Left to Solve replaces an accepted proof when a new one is at least 5%
+shorter. None of the theorems is new. The explanation at the top of each file says what differs from the earlier proof
+and which published argument it follows.
+
+| File in `shorter-proofs/` | What it says | Length in characters | First solved by | Status |
+|---|---|---|---|---|
+| `AgohGiuga.isStrongGiuga_iff.lean` | A composite number is a strong Giuga number exactly when it is a Carmichael number and a weak Giuga number | 2,022 (was 4,118) | @TheWaler; earlier shorter proof by @vailKAKO | **Accepted** on 2 Jan 2027 ([receipt 214801](https://lefttosolve.com/r/214801)) |
+| `Hilbert17.f_not_sum_of_squares.lean` | The Motzkin polynomial is not a sum of squares of polynomials | 1,769 (was 3,047) | @philipsaint | **Accepted** on 2 Jan 2027 ([receipt 215400](https://lefttosolve.com/r/215400)) |
+| `LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect.lean` | A finite abelian group is a Leinster group exactly when it is cyclic of perfect order | 1,593 (was 6,918) | @TheWaler | Sent, waiting ([receipt 215942](https://lefttosolve.com/r/215942)) |
+| `Erdos1034.erdos_1034.variants.k4_free.lean` | A conjecture of Erdős and Faudree fails even for graphs without a K₄ (construction by Jie Ma and Quanyu Tang) | 3,649 (was 8,756) | @Genbox | Sent, waiting ([receipt 216173](https://lefttosolve.com/r/216173)) |
+| `Borsuk.borsuk_conjecture.four.nine_parts.lean` | Every bounded set in four dimensions splits into nine parts of smaller diameter | 4,024 (was 9,042) | @Genbox | Sent, waiting ([receipt 216264](https://lefttosolve.com/r/216264)) |
+| `Erdos1182.erdos_1182.parts.ii.lean` | The function F(n) of Erdős problem 1182 grows linearly | 2,503 (was 14,007) | @Genbox | Sent, waiting ([receipt 216652](https://lefttosolve.com/r/216652)) |
+| `Erdos503.erdos_503.variants.lower_bound.lean` | In n dimensions there are n(n + 1)/2 points such that every three of them form an isosceles triangle | 1,656 (was 4,391) | @luciusacarr | Sent, waiting ([receipt 216870](https://lefttosolve.com/r/216870)) |
+
+"Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
+`tools/prooflen.py`, without comments and spaces. All seven files passed `tools/check.sh` on our own computer.
+
+## Step proofs
 
 | File in `proofs/` | Part of | What this step says | Original proof by | Status |
 |---|---|---|---|---|
