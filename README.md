@@ -43,9 +43,10 @@ and which published argument it follows.
 | `Borsuk.borsuk_conjecture.four.nine_parts.lean` | Every bounded set in four dimensions splits into nine parts of smaller diameter | 4,024 (was 9,042) | @Genbox | Sent, waiting ([receipt 216264](https://lefttosolve.com/r/216264)) |
 | `Erdos1182.erdos_1182.parts.ii.lean` | The function F(n) of Erdős problem 1182 grows linearly | 2,503 (was 14,007) | @Genbox | Sent, waiting ([receipt 216652](https://lefttosolve.com/r/216652)) |
 | `Erdos503.erdos_503.variants.lower_bound.lean` | In n dimensions there are n(n + 1)/2 points such that every three of them form an isosceles triangle | 1,656 (was 4,391) | @luciusacarr | Sent, waiting ([receipt 216870](https://lefttosolve.com/r/216870)) |
+| `Erdos902.erdos_902.variants.erdos_lower.lean` | A tournament in which every n players are all beaten by some other player needs at least 2^(n + 1) − 1 players | 1,761 (was 4,329) | @Deldor14 | Sent, waiting ([receipt 217201](https://lefttosolve.com/r/217201)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All seven files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All eight files passed `tools/check.sh` on our own computer.
 
 ## Step proofs
 
