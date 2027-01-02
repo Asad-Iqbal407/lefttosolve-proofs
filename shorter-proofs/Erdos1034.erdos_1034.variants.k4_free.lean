@@ -12,7 +12,7 @@ sides, which is symmetric. The colouring gives at once that there is no `K₄` a
 vertices outside the independent set. The sizes come from limits of floor functions instead of explicit estimates.
 -/
 
-open Finset SimpleGraph Topology
+open Filter Finset SimpleGraph Topology
 
 theorem OMA.solution : type_of% @Erdos1034.erdos_1034.variants.k4_free := by
   classical
