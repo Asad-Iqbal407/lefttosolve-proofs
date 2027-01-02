@@ -62,9 +62,10 @@ and which published argument it follows.
 | `Erdos1130.erdos_1130.variants.erdos_sqrt.lean` | Erdős [Er47, Theorem 2, pp. (Erdős Problem 1130 — erdos sqrt) | 2,845 (was 5,645) | @koolkao | Sent, waiting ([receipt 219592](https://lefttosolve.com/r/219592)) |
 | `Erdos1213.erdos_1213.variants.hegyvari.lean` | Hegyvári [He86] proved that one can take f(a,K) \ll ae^{O(K)}. (Erdős Problem 1213 — hegyvari) | 2,786 (was 5,243) | @NoahPuckett-IO | Sent, waiting ([receipt 219629](https://lefttosolve.com/r/219629)) |
 | `Erdos1022.erdos_1022.variants.lt_two.lean` | This is false, and c_t<2 for all t: a counterexample is provided by Wood [Wo13b], who constructs, for any r\geq 2, a triangle-free 2-degenerate r-uniform hypergraph with  (Erdős Problem 1022 — lt two) | 2,056 (was 6,325) | @malikfassi | Sent, waiting ([receipt 219774](https://lefttosolve.com/r/219774)) |
+| `Erdos832.erdos_832.lean` | Let r\geq 3 and k be sufficiently large in terms of r. (Erdős Problem 832) | 2,608 (was 4,530) | @PanPapag | Sent, waiting ([receipt 219798](https://lefttosolve.com/r/219798)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All 26 files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All 27 files passed `tools/check.sh` on our own computer.
 
 Three proofs were first sent by mistake although `tools/check.sh` had refused them. In Erdős 503 and Erdős 762 a line `open Classical`
 makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. In Erdős 1034
