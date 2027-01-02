@@ -68,9 +68,10 @@ and which published argument it follows.
 | `Erdos252.erdos_252.variants.k_eq_zero.lean` | `∑ σ 0 n / n!` is irrational. (Erdős Problem 252 — k eq zero) | 1,718 (was 3,107) | @philipsaint | Sent, waiting ([receipt 220245](https://lefttosolve.com/r/220245)) |
 | `Erdos761.erdos_761.variants.parts_ii_imp_i.lean` | A positive answer to the second question implies a positive answer to the first via the bound mentioned in [760]. (Erdős Problem 761 — parts ii imp i) | 1,730 (was 4,359) | @rorcores | Sent, waiting ([receipt 220418](https://lefttosolve.com/r/220418)) |
 | `Erdos331.erdos_331.variants.ruzsa.lean` | Ruzsa suggests that a non-trivial variant of this problem arises if one imposes the stronger condition that |A \cap \{1,\dots,N\}| \sim c_A N^{1/2} for some constant c_A> (Erdős Problem 331 — ruzsa) | 2,513 (was 5,166) | @ysanatomic | Sent, waiting ([receipt 220966](https://lefttosolve.com/r/220966)) |
+| `Erdos423.erdos_423.variants.lower_bound.lean` | Tang [Ta26] proved the lower bound a_n=n+\Omega(\log\log n). (Erdős Problem 423 — lower bound) | 3,678 (was 5,643) | @Genbox | Sent, waiting ([receipt 223229](https://lefttosolve.com/r/223229)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All 32 files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All 33 files passed `tools/check.sh` on our own computer.
 
 Three proofs were first sent by mistake although `tools/check.sh` had refused them. In Erdős 503 and Erdős 762 a line `open Classical`
 makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. In Erdős 1034
