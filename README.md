@@ -66,9 +66,10 @@ and which published argument it follows.
 | `Erdos252.erdos_252.variants.k_eq_one.lean` | `∑ σ 1 n / n!` is irrational. (Erdős Problem 252 — k eq one) | 1,878 (was 6,074) | @philipsaint | Sent, waiting ([receipt 219997](https://lefttosolve.com/r/219997)) |
 | `Erdos762.erdos_762.variants.steiner.lean` | This has been disproved by Steiner [St24b], who constructed a graph G with \omega(G)=4, \zeta(G)=4, and \chi(G)=7. (Erdős Problem 762 — steiner) | 2,063 (was 5,369) | @Genbox | Sent, waiting ([receipt 220197](https://lefttosolve.com/r/220197)) |
 | `Erdos252.erdos_252.variants.k_eq_zero.lean` | `∑ σ 0 n / n!` is irrational. (Erdős Problem 252 — k eq zero) | 1,718 (was 3,107) | @philipsaint | Sent, waiting ([receipt 220245](https://lefttosolve.com/r/220245)) |
+| `Erdos761.erdos_761.variants.parts_ii_imp_i.lean` | A positive answer to the second question implies a positive answer to the first via the bound mentioned in [760]. (Erdős Problem 761 — parts ii imp i) | 1,730 (was 4,359) | @rorcores | Sent, waiting ([receipt 220418](https://lefttosolve.com/r/220418)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All 30 files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All 31 files passed `tools/check.sh` on our own computer.
 
 Three proofs were first sent by mistake although `tools/check.sh` had refused them. In Erdős 503 and Erdős 762 a line `open Classical`
 makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. In Erdős 1034
