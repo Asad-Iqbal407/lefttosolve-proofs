@@ -57,9 +57,10 @@ and which published argument it follows.
 | `Erdos629.erdos_629.variants.n_two.lean` | Erdős, Rubin, and Taylor [ERT80] proved n(2)=6. (Erdős Problem 629 — n two) | 2,333 (was 5,178) | @Genbox | Sent, waiting ([receipt 219245](https://lefttosolve.com/r/219245)) |
 | `Erdos902.erdos_902.variants.szekeres_lower.lean` | Szekeres and Szekeres [SzSz65] proved that f(3)=19 and n2^n \ll f(n). (Erdős Problem 902 — szekeres lower) | 2,104 (was 4,780) | @Genbox | Sent, waiting ([receipt 219259](https://lefttosolve.com/r/219259)) |
 | `Erdos329.exists_sidon_pos_density.lean` | It is possible to construct a Sidon set with positive density. (Erdős Problem 329: Maximum Density of Sidon Sets) | 3,243 (was 7,728) | @Dugongue | Sent, waiting ([receipt 219388](https://lefttosolve.com/r/219388)) |
+| `Erdos668.erdos_668.parts.ii.lean` | Is it always >1 for n>3? In fact this is =1 also for n=4, the unique example given by two equilateral triangles joined by an edge. (Erdős Problem 668 — ii) | 2,521 (was 6,980) | @TheWaler | Sent, waiting ([receipt 219548](https://lefttosolve.com/r/219548)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All 21 files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All 22 files passed `tools/check.sh` on our own computer.
 
 Three proofs were first sent by mistake although `tools/check.sh` had refused them. In Erdős 503 and Erdős 762 a line `open Classical`
 makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. In Erdős 1034
