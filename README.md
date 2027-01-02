@@ -50,9 +50,10 @@ and which published argument it follows.
 | `Erdos168.erdos_168.variants.limit_exists.lean` | The limit F(N)/N exists, where F(N) is the largest size of a subset of {1,...,N} that contains no n, 2n, 3n together (Graham, Spencer and Witsenhausen) | 6,408 (was 10,214) | @amp2600 | Sent, waiting ([receipt 218662](https://lefttosolve.com/r/218662)) |
 | `Erdos211.erdos_211.variants.sharpness.lean` | Point sets with at most 3 points on any line whose number of 3-point lines is n^2/6 asymptotically (sharpness of Erdos 211) | 4,331 (was 8,556) | @ldy985 | Sent, waiting ([receipt 218784](https://lefttosolve.com/r/218784)) |
 | `Erdos245.erdos_245.variants.two.lean` | For a thin infinite set A of naturals, the limsup of |(A+A) up to N| / |A up to N| is at least 2 (Erdos 245) | 3,971 (was 8,524) | @Genbox | Sent, waiting ([receipt 218833](https://lefttosolve.com/r/218833)) |
+| `Erdos198.baumgartner_strong.lean` | In a rational vector space, a set meeting every infinite arithmetic progression but at most 2 points of each k-term progression (Baumgartner, Erdos 198) | 5,749 (was 10,174) | @ysanatomic | Sent, waiting ([receipt 218879](https://lefttosolve.com/r/218879)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All fourteen files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All fifteen files passed `tools/check.sh` on our own computer.
 
 Three proofs were first sent by mistake although `tools/check.sh` had refused them. In Erdős 503 and Erdős 762 a line `open Classical`
 makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. In Erdős 1034
