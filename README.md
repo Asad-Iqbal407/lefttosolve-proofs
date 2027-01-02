@@ -46,9 +46,10 @@ and which published argument it follows.
 | `Erdos902.erdos_902.variants.erdos_lower.lean` | A tournament in which every n players are all beaten by some other player needs at least 2^(n + 1) − 1 players | 1,761 (was 4,329) | @Deldor14 | Sent, waiting ([receipt 217201](https://lefttosolve.com/r/217201)) |
 | `Erdos762.erdos_762.variants.bounded_clique_number.lean` | For every n there is a constant f so that a graph without a clique of n vertices has chromatic number at most its cochromatic number plus f | 2,152 (was 5,308) | @Genbox | Corrected copy sent, waiting ([receipt 218215](https://lefttosolve.com/r/218215)); the first copy had the mistake described below ([receipt 217521](https://lefttosolve.com/r/217521)) |
 | `Erdos1182.erdos_1182.variants.nikiforov_rousseau.lean` | The function F(n) of Erdős problem 1182 is smaller than 50n for large n | 2,248 (was 6,847) | @steveDOTdigital | Sent, waiting ([receipt 217595](https://lefttosolve.com/r/217595)) |
+| `Erdos126.erdos_126.variants.IsBigO.lean` | The function f(n) of Erdős problem 126 (the number of primes dividing the product of all sums a + b) grows at most like n / log n | 3,419 (was 6,935) | @Rahul-007afk | Sent, waiting ([receipt 218464](https://lefttosolve.com/r/218464)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All ten files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All eleven files passed `tools/check.sh` on our own computer.
 
 Three proofs were first sent by mistake although `tools/check.sh` had refused them. In Erdős 503 and Erdős 762 a line `open Classical`
 makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. In Erdős 1034
