@@ -39,7 +39,7 @@ and which published argument it follows.
 | `AgohGiuga.isStrongGiuga_iff.lean` | A composite number is a strong Giuga number exactly when it is a Carmichael number and a weak Giuga number | 2,022 (was 4,118) | @TheWaler; earlier shorter proof by @vailKAKO | **Accepted** on 2 Jan 2027 ([receipt 214801](https://lefttosolve.com/r/214801)) |
 | `Hilbert17.f_not_sum_of_squares.lean` | The Motzkin polynomial is not a sum of squares of polynomials | 1,769 (was 3,047) | @philipsaint | **Accepted** on 2 Jan 2027 ([receipt 215400](https://lefttosolve.com/r/215400)) |
 | `LeinsterGroup.abelian_is_leinster_iff_cyclic_perfect.lean` | A finite abelian group is a Leinster group exactly when it is cyclic of perfect order | 1,593 (was 6,918) | @TheWaler | Sent, waiting ([receipt 215942](https://lefttosolve.com/r/215942)) |
-| `Erdos1034.erdos_1034.variants.k4_free.lean` | A conjecture of Erdős and Faudree fails even for graphs without a K₄ (construction by Jie Ma and Quanyu Tang) | 3,649 (was 8,756) | @Genbox | First copy sent with the mistake described below ([receipt 216173](https://lefttosolve.com/r/216173)); corrected copy being checked |
+| `Erdos1034.erdos_1034.variants.k4_free.lean` | A conjecture of Erdős and Faudree fails even for graphs without a K₄ (construction by Jie Ma and Quanyu Tang) | 3,655 (was 8,756) | @Genbox | Corrected copy sent, waiting ([receipt 218431](https://lefttosolve.com/r/218431)); the first copy had the mistake described below ([receipt 216173](https://lefttosolve.com/r/216173)) |
 | `Borsuk.borsuk_conjecture.four.nine_parts.lean` | Every bounded set in four dimensions splits into nine parts of smaller diameter | 4,024 (was 9,042) | @Genbox | Sent, waiting ([receipt 216264](https://lefttosolve.com/r/216264)) |
 | `Erdos1182.erdos_1182.parts.ii.lean` | The function F(n) of Erdős problem 1182 grows linearly | 2,503 (was 14,007) | @Genbox | Sent, waiting ([receipt 216652](https://lefttosolve.com/r/216652)) |
 | `Erdos503.erdos_503.variants.lower_bound.lean` | In n dimensions there are n(n + 1)/2 points such that every three of them form an isosceles triangle | 1,666 (was 4,391) | @luciusacarr | Corrected copy sent, waiting ([receipt 218222](https://lefttosolve.com/r/218222)); the first copy had the mistake described below ([receipt 216870](https://lefttosolve.com/r/216870)) |
@@ -48,12 +48,12 @@ and which published argument it follows.
 | `Erdos1182.erdos_1182.variants.nikiforov_rousseau.lean` | The function F(n) of Erdős problem 1182 is smaller than 50n for large n | 2,248 (was 6,847) | @steveDOTdigital | Sent, waiting ([receipt 217595](https://lefttosolve.com/r/217595)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. Nine of the ten files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All ten files passed `tools/check.sh` on our own computer.
 
 Three proofs were first sent by mistake although `tools/check.sh` had refused them. In Erdős 503 and Erdős 762 a line `open Classical`
-makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. The copies in this folder are the
-corrected ones; they passed the check and were sent again. In Erdős 1034 (`k4_free`) the word `Filter` was missing in the `open` line, so
-the first copy does not compile. The copy in this folder has that word; it is still being checked and has not been sent again.
+makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. In Erdős 1034
+(`k4_free`) the word `Filter` was missing in the `open` line, so the first copy does not compile. The copies in this folder are the
+corrected ones; all three passed the check and were sent again.
 
 ## Step proofs
 
