@@ -54,9 +54,10 @@ and which published argument it follows.
 | `Erdos264.erdos_264.variants.example.lean` | One example is 2^{2^n}. (Erdős Problem 264 — example) | 4,323 (was 7,125) | @philipsaint | Sent, waiting ([receipt 218886](https://lefttosolve.com/r/218886)) |
 | `Erdos210.erdos_210.variants.even_upper_bound.lean` | Green and Tao [GrTa13, Proposition 2.1] give configurations attaining n/2 ordinary lines for sufficiently large even n. (Erdős Problem 210 — even upper bound) | 4,676 (was 5,775) | @marcusbuffett | Sent, waiting ([receipt 219034](https://lefttosolve.com/r/219034)) |
 | `Erdos1087.erdos_1087.variants.upper.lean` | Erdős and Purdy [ErPu71] proved n^3\log n \ll f(n) \ll n^{7/2}. (Erdős Problem 1087 — upper) | 3,316 (was 7,358) | @senamakel | Sent, waiting ([receipt 219046](https://lefttosolve.com/r/219046)) |
+| `Erdos629.erdos_629.variants.n_two.lean` | Erdős, Rubin, and Taylor [ERT80] proved n(2)=6. (Erdős Problem 629 — n two) | 2,333 (was 5,178) | @Genbox | Sent, waiting ([receipt 219245](https://lefttosolve.com/r/219245)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All eighteen files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All nineteen files passed `tools/check.sh` on our own computer.
 
 Three proofs were first sent by mistake although `tools/check.sh` had refused them. In Erdős 503 and Erdős 762 a line `open Classical`
 makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. In Erdős 1034
