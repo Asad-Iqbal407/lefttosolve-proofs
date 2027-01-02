@@ -60,9 +60,10 @@ and which published argument it follows.
 | `Erdos668.erdos_668.parts.ii.lean` | Is it always >1 for n>3? In fact this is =1 also for n=4, the unique example given by two equilateral triangles joined by an edge. (Erdős Problem 668 — ii) | 2,521 (was 6,980) | @TheWaler | Sent, waiting ([receipt 219548](https://lefttosolve.com/r/219548)) |
 | `Erdos802.erdos_802.variants.r_eq_three.lean` | Ajtai, Komlós, and Szemerédi [AKS80] proved the conjectured bound when r = 3: any triangle-free graph on n vertices with average degree t contains an independent set on \ (Erdős Problem 802 — r eq three) | 3,274 (was 6,151) | @senamakel | Sent, waiting ([receipt 219573](https://lefttosolve.com/r/219573)) |
 | `Erdos1130.erdos_1130.variants.erdos_sqrt.lean` | Erdős [Er47, Theorem 2, pp. (Erdős Problem 1130 — erdos sqrt) | 2,845 (was 5,645) | @koolkao | Sent, waiting ([receipt 219592](https://lefttosolve.com/r/219592)) |
+| `Erdos1213.erdos_1213.variants.hegyvari.lean` | Hegyvári [He86] proved that one can take f(a,K) \ll ae^{O(K)}. (Erdős Problem 1213 — hegyvari) | 2,786 (was 5,243) | @NoahPuckett-IO | Sent, waiting ([receipt 219629](https://lefttosolve.com/r/219629)) |
 
 "Waiting" means that the site has the file but has **not** accepted it yet. Lengths are counted by the project's tool
-`tools/prooflen.py`, without comments and spaces. All 24 files passed `tools/check.sh` on our own computer.
+`tools/prooflen.py`, without comments and spaces. All 25 files passed `tools/check.sh` on our own computer.
 
 Three proofs were first sent by mistake although `tools/check.sh` had refused them. In Erdős 503 and Erdős 762 a line `open Classical`
 makes Lean print the allowed axiom `Classical.choice` as `choice`, which the checker does not accept. In Erdős 1034
